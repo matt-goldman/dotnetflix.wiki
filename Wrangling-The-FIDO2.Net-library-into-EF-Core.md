@@ -1,0 +1,1 @@
+Here are the key changes needed to get the FIDO2.Net library to play nice with EF Core
