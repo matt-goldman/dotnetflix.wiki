@@ -1,3 +1,18 @@
-Welcome to the dotnetflix wiki!
+Dotnetflix is a demo solution designed to showcase various passwordless authentication scenarios. The architecture of the solution is shown in the following diagram:
 
-This repo is a demonstration of various approaches to authentication without passwords.
+<img width="800" alt="image" src="https://github.com/matt-goldman/dotnetflix/assets/19944129/bac22181-4908-45b4-a5c8-650513f4e61d">
+
+_**Figure:** Dotnetflix consists of various APIs that need to communicate with each other, a web UI and a mobile/TV client app._
+
+
+IdentityServer is used for authentication, and all communication between the components is secured using JWTs and OIDC. The solutions shown don't replace JWTs, but rather showcase the alternative options to passwords for obtaining them.
+
+
+The following table lists these scenarios and links to the page in the wiki that highlights the relevant code.
+
+| **Scenario**                    | **Authentication mechanism** | **Relevant code**|
+|---------------------------------|------------------------------|-----------------|
+| API to API                      | Client credentials grant     |    |
+| TV app                          | Device code grant            |    |
+| Laptop or desktop: registration | Username and password        |    |
+| Laptop, desktop, or phone: login | WebAuthN |
