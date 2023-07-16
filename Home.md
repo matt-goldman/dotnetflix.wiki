@@ -10,9 +10,9 @@ IdentityServer is used for authentication, and all communication between the com
 
 The following table lists these scenarios and links to the page in the wiki that highlights the relevant code.
 
-| **Scenario**                    | **Authentication mechanism** | **Relevant code**|
+| **Scenario**                    | **Authentication mechanism** | **Relevant wiki page**|
 |---------------------------------|------------------------------|-----------------|
-| API to API                      | Client credentials grant     |    |
+| API to API                      | Client credentials grant     | https://github.com/matt-goldman/dotnetflix/wiki/1.-The-Client-Credentials-Grant   |
 | TV app                          | Device code grant            |    |
 | Laptop or desktop: registration | Username and password        |    |
 | Laptop, desktop, or phone: login | WebAuthN |
