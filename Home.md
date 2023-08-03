@@ -15,4 +15,4 @@ The following table lists these scenarios and links to the page in the wiki that
 | Laptop or desktop: registration | Username and password        | [1. The Authorisation Code Grant](https://github.com/matt-goldman/dotnetflix/wiki/1.-The-Authorisation-Code-Grant)   |
 | API to API                      | Client credentials grant     | [2. The Client Credentials Grant](https://github.com/matt-goldman/dotnetflix/wiki/1.-The-Client-Credentials-Grant)   |
 | TV app                          | Device code grant            | [3. The Device Code Grant](https://github.com/matt-goldman/dotnetflix/wiki/2.-The-Device-Code-Grant)   |
-| Laptop, desktop, or phone: login | WebAuthN | [[6. The WebAuthN Ceremonies|6.-The-WebAuthN-Ceremonies]] |
+| Laptop, desktop, or phone: login | WebAuthN | [[The WebAuthN Ceremonies|6.-The-WebAuthN-Ceremonies]] |
